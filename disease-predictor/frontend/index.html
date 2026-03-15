@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Disease Prediction System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Disease Prediction System</h1>
+    <h3>Select Your Symptoms</h3>
+
+    <div id="symptoms">
+        <label><input type="checkbox" value="fever"> Fever</label>
+        <label><input type="checkbox" value="cough"> Cough</label>
+        <label><input type="checkbox" value="headache"> Headache</label>
+        <label><input type="checkbox" value="fatigue"> Fatigue</label>
+        <label><input type="checkbox" value="vomiting"> Vomiting</label>
+        <label><input type="checkbox" value="diarrhea"> Diarrhea</label>
+        <label><input type="checkbox" value="joint pain"> Joint Pain</label>
+        <label><input type="checkbox" value="rash"> Rash</label>
+        <label><input type="checkbox" value="loss of smell"> Loss of Smell</label>
+        <label><input type="checkbox" value="stomach pain"> Stomach Pain</label>
+        <label><input type="checkbox" value="nausea"> Nausea</label>
+        <label><input type="checkbox" value="sensitivity to light"> Sensitivity to Light</label>
+        <label><input type="checkbox" value="sore throat"> Sore Throat</label>
+        <label><input type="checkbox" value="runny nose"> Runny Nose</label>
+        <label><input type="checkbox" value="chills"> Chills</label>
+        <label><input type="checkbox" value="sweating"> Sweating</label>
+    </div>
+
+    <button onclick="predictDisease()">Predict Disease</button>
+
+    <h2>Prediction Results</h2>
+    <div id="result"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

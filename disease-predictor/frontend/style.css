@@ -1,0 +1,123 @@
+:root {
+    --primary-color: #2c3e50;
+    --accent-color: #27ae60;
+    --bg-color: #f8f9fa;
+    --text-color: #333;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    background: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: var(--white);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+h3 {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+#symptoms {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+    text-align: left;
+}
+
+#symptoms label {
+    display: flex;
+    align-items: center;
+    background: #f1f1f1;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#symptoms label:hover {
+    background: #e5e5e5;
+}
+
+#symptoms input[type="checkbox"] {
+    margin-right: 10px;
+    transform: scale(1.2);
+}
+
+button {
+    padding: 12px 30px;
+    font-size: 18px;
+    background: var(--accent-color);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: transform 0.1s, background 0.2s;
+}
+
+button:hover {
+    background: #219150;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+h2 {
+    margin-top: 40px;
+    color: var(--primary-color);
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+#result {
+    margin-top: 20px;
+}
+
+.result-item {
+    background: #eef7f2;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border-left: 5px solid var(--accent-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.disease-name {
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+.probability {
+    color: var(--accent-color);
+    font-weight: bold;
+}
+
+.error {
+    color: #e74c3c;
+    background: #fdf2f2;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #fab1a0;
+}
